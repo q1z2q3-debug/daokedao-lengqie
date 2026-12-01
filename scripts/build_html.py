@@ -26,7 +26,7 @@ def cn2num(s):
         return (_CN[a] if a else 1)*10 + (_CN[b] if b else 0)
     return _CN[s]
 
-VOL_RANGES = []   # [(起节, 止节, '卷一'), ...] 定稿后补
+VOL_RANGES = [(1,4,'卷一'),(5,7,'卷二'),(8,10,'卷三'),(11,13,'卷四')]   # 科判草案 v0.2，待作者拍板
 def vol_of(n):
     for a,b,name in VOL_RANGES:
         if a <= n <= b: return name
@@ -214,7 +214,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘"),
            ("体例", "四卷 · 义理分节 · 每节六段 · 历代诸说小栏"),
            ("参证", "虚妄唯识 · 真常唯心 · 宗下印心"),
-           ("版本", "v0.1.0 · 二〇二六年十二月")],
+           ("版本", "v0.2.0 · 二〇二六年十二月")],
     seal="伽",
 )
 
