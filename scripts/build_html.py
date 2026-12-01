@@ -37,8 +37,15 @@ LINE_MAP = {}
 LINE_ORDER = []
 LINE_DESC = {}
 
-# ---------- 图注字典（定稿后补）：key -> (题注, 看图要点) ----------
-FIG_CAP = {}
+# ---------- 图注字典：key -> (题注, 看图要点) ----------
+FIG_CAP = {
+    "lc3-haishang": ("图一　藏识海·转识浪：海是藏识常住体，浪是转识随缘用",
+                     "看图看浪根不离海：转识依藏识起，藏识不离转识，非一非异"),
+    "lc4-niju": ("图二　一泥聚作种种器：同一法无我，方便或说藏或说无我",
+                 "看图看左源右流：异名同归，器不离泥，藏非外道实我"),
+    "lc7-zongshuo": ("图三　宗通与说通：宗是内证自觉，说是方便度他",
+                     "看中缝一心相连：先内证后他说，宗说不相离"),
+}
 
 if not MD.exists():
     sys.exit("母本不存在：%s" % MD)
@@ -62,7 +69,7 @@ for _l in src.split("\n"):
     if _mh:
         _flush(); _cur_figs = []
         _cur = cn2num(_mh.group(1)); continue
-    _ff = re.search(r"<!-- FIG:(\w+) -->", _l)
+    _ff = re.search(r"<!-- FIG:([\w-]+) -->", _l)
     if _ff:
         k = _ff.group(1)
         fig_num[k] = _cur; _cur_figs.append(k)
@@ -84,7 +91,7 @@ def _fig(m):
           'background-image:url(\'%s\')"></div>' % (pad, data))
     return ('<figure class="fig">%s<figcaption>%s<br><span>%s</span></figcaption></figure>'
             % (bg, title, note))
-src = re.sub(r"<!-- FIG:(\w+) -->", _fig, src)
+src = re.sub(r"<!-- FIG:([\w-]+) -->", _fig, src)
 
 # ---------- 名相词条检索索引（md 阶段按节归集，仅收「字源与名相」栏） ----------
 sec_order, sec_title, sec_terms = [], {}, {}
@@ -221,7 +228,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘"),
            ("体例", "四卷 · 义理分节 · 每节六段 · 历代诸说小栏"),
            ("参证", "虚妄唯识 · 真常唯心 · 宗下印心"),
-           ("版本", "v0.5.1 · 二〇二六年十二月")],
+           ("版本", "v0.6.0 · 二〇二六年十二月")],
     seal="伽",
 )
 
