@@ -1,0 +1,30 @@
+{
+  "slug": "lengqie",
+  "out": "daokedao-lengqie",
+  "package": "com.daokedao.lengqie",
+  "app_name": "道可道·楞伽经",
+  "version_code": 700,
+  "version_name": "0.7.0",
+  "docs": "docs",
+  "entry": "book.html",
+  "copy_files": [
+    "book.html"
+  ],
+  "copy_dirs": [],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-lengqie/",
+    "https://q1z2q3-debug.github.io/daokedao-lengqie",
+    "/daokedao-lengqie/"
+  ],
+  "bare_index_fix": false,
+  "strip_blocks": [],
+  "strip_hrefs": ["sitemap.xml"],
+  "strip_link_regex": ["fonts/css2"],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": ["/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc", 2],
+      "700": ["/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", 2]
+    }
+  }
+}
