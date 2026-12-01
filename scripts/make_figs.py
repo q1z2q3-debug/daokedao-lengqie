@@ -70,6 +70,56 @@ def fig_zongshuo():
     return f.save(str(OUT))
 
 
+def fig_erwowo():
+    f = Fig("二无我 · 人法双破", "lc5-erwowo")
+    # 外框：人我执；内框：法我执；中心无我
+    f.rect(210, 148, 340, 204, BR, P, 1.2)
+    f.t(236, 172, "人我执（补特伽罗）", 10, LG, 'start')
+    f.rect(270, 192, 220, 116, BR, P, 1.0)
+    f.t(290, 214, "法我执（诸法自体）", 10, LG, 'start')
+    f.dot(380, 250, 5, OCH)
+    f.t(380, 278, "无我", 13, OCH)
+    f.t(380, 384, "外破人我、内破法我；二障（烦恼·所知）、二死（分段·变易）俱离", 11, BR)
+    f.concl("觉人法无我、断障离死，是名佛知觉")
+    return f.save(str(OUT))
+
+
+def fig_liju():
+    f = Fig("离一异 · 离四句", "lc6-liju")
+    # 左列四句边见牌
+    sides = ["一异", "俱不俱", "有无非有非无", "常无常"]
+    for i, s in enumerate(sides):
+        y = 150 + i * 56
+        f.rect(110, y, 190, 42, BR, P, 1.0)
+        f.t(205, y + 26, s, 12, INK)
+    # 中缝断口：四句不通圣智
+    f.line(360, 140, 360, 330, LINE, 1.2, "4,4")
+    f.t(470, 214, "自觉圣智", 14, OCH, 'start')
+    f.t(470, 244, "离四句 · 觉自心现量", 11, BR, 'start')
+    f.t(470, 272, "外性非性，不坏缘起", 10, LG, 'start')
+    f.t(380, 384, "离二边不是折中骑墙；四句皆是妄想计著，圣智俱离", 11, BR)
+    f.concl("离一异俱不俱有无常无常，入第一真实义")
+    return f.save(str(OUT))
+
+
+def fig_yishen():
+    f = Fig("三种意生身", "lc9-yishen")
+    # 三级递升台阶（左低右高），表三品依地分齐
+    f.rect(110, 300, 170, 56, BR, P, 1.0)
+    f.rect(290, 250, 170, 106, BR, P, 1.0)
+    f.rect(470, 200, 170, 156, BR, P, 1.0)
+    f.t(195, 324, "三昧乐正受", 11, INK)
+    f.t(195, 342, "三·四·五地", 9, LG)
+    f.t(375, 284, "觉法自性性", 11, INK)
+    f.t(375, 302, "第八地 · 如幻三昧", 9, LG)
+    f.t(555, 234, "种类俱生无行作", 11, INK)
+    f.t(555, 252, "觉一切佛法 · 自得乐相", 9, LG)
+    f.t(380, 384, "无生法忍所得，如幻梦水月镜像；非外道五通，非实有色身", 11, BR)
+    f.concl("三品依地分齐，如幻三昧一时俱生，成熟众生")
+    return f.save(str(OUT))
+
+
 if __name__ == "__main__":
-    for fn in (fig_haishang, fig_niju, fig_zongshuo):
+    for fn in (fig_haishang, fig_niju, fig_zongshuo,
+               fig_erwowo, fig_liju, fig_yishen):
         print(fn())
