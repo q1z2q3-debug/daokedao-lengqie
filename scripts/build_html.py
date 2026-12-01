@@ -86,23 +86,28 @@ def _fig(m):
             % (bg, title, note))
 src = re.sub(r"<!-- FIG:(\w+) -->", _fig, src)
 
-# ---------- 名相词条检索索引（md 阶段按节归集） ----------
+# ---------- 名相词条检索索引（md 阶段按节归集，仅收「字源与名相」栏） ----------
 sec_order, sec_title, sec_terms = [], {}, {}
 sec_line, sec_lead = {}, {}
 _cur = None
+_in_terms = False
 for _line in src.split("\n"):
     _mh = re.match(r"^## (第[一二三四五六七八九十]+节)\s*(.*)", _line)
     if _mh:
         _num = cn2num(_mh.group(1).replace("第", "").replace("节", ""))
         _cur = _num
+        _in_terms = False
         sec_order.append(_num)
         sec_title[_num] = _mh.group(2).strip()
         sec_terms.setdefault(_num, [])
         if _num in LINE_MAP:
             sec_line[_num], sec_lead[_num] = LINE_MAP[_num]
         continue
+    if _line.startswith("### "):
+        _in_terms = ("字源与名相" in _line)
+        continue
     _mt = re.match(r"^- \*\*([^*]+)\*\*[:：]", _line)
-    if _mt and _cur is not None:
+    if _mt and _cur is not None and _in_terms:
         _term = _mt.group(1).strip()
         if _term not in sec_terms[_cur]:
             sec_terms[_cur].append(_term)
@@ -216,7 +221,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘"),
            ("体例", "四卷 · 义理分节 · 每节六段 · 历代诸说小栏"),
            ("参证", "虚妄唯识 · 真常唯心 · 宗下印心"),
-           ("版本", "v0.3.1 · 二〇二六年十二月")],
+           ("版本", "v0.4.0 · 二〇二六年十二月")],
     seal="伽",
 )
 
