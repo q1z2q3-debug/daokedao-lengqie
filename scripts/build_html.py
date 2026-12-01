@@ -116,6 +116,8 @@ body = BODY_TMP.read_text(encoding="utf-8")
 
 # ---------- 3) 后处理 ----------
 body = re.sub(r"<h([23])\s*\n\s*", r"<h\1 ", body)
+# 合并标题标签内部的折行（pandoc 偶发把长标题拆两行）
+body = re.sub(r'(<h[23][^>]*>.*?)\n(.*?</h[23]>)', lambda m: m.group(1) + " " + m.group(2), body, flags=re.S)
 heads = re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', body, flags=re.S)
 sec_id = {}
 groups = {name: [] for _, _, name in VOL_RANGES}
@@ -214,7 +216,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘"),
            ("体例", "四卷 · 义理分节 · 每节六段 · 历代诸说小栏"),
            ("参证", "虚妄唯识 · 真常唯心 · 宗下印心"),
-           ("版本", "v0.3.0 · 二〇二六年十二月")],
+           ("版本", "v0.3.1 · 二〇二六年十二月")],
     seal="伽",
 )
 
