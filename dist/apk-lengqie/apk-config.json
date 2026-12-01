@@ -3,8 +3,8 @@
   "out": "daokedao-lengqie",
   "package": "com.daokedao.lengqie",
   "app_name": "道可道·楞伽经",
-  "version_code": 710,
-  "version_name": "0.7.1",
+  "version_code": 720,
+  "version_name": "0.7.2",
   "docs": "docs",
   "entry": "book.html",
   "copy_files": [
