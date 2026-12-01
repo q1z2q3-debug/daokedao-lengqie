@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "若引用本书，请用下列格式。"
 title: "润泽说 道可道之楞伽经"
-abstract: "《楞伽阿跋多罗宝经》通释：会通虚妄唯识与真常唯心，辨如来藏藏识、五法三自性八识二无我，明宗通说通与转识成智。四卷十三节草案，第一节序分底本已录，余节深解待母本定稿。"
+abstract: "《楞伽阿跋多罗宝经》通释：会通虚妄唯识与真常唯心，辨如来藏藏识、五法三自性八识二无我，明宗通说通与转识成智。四卷十二节，前两节底本已录，余节深解待母本定稿。"
 authors:
   - name: "润泽"
 date-released: 2026-12-02
-version: 0.2.0
+version: 0.3.0
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/q1z2q3-debug/daokedao-lengqie"
 url: "https://q1z2q3-debug.github.io/daokedao-lengqie/"
