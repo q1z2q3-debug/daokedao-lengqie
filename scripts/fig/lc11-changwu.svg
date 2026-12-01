@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">破外道常无常计</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="280" y="188" width="200" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="380" y="218" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">如来</text>
+<text x="380" y="240" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">非常非无常</text>
+<rect x="90" y="198" width="120" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="228" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">常</text>
+<line x1="231" y1="217" x2="245" y2="231" stroke="#994433" stroke-width="1.2"/>
+<line x1="231" y1="231" x2="245" y2="217" stroke="#994433" stroke-width="1.2"/>
+<rect x="550" y="198" width="120" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="228" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无常</text>
+<line x1="515" y1="217" x2="529" y2="231" stroke="#994433" stroke-width="1.2"/>
+<line x1="515" y1="231" x2="529" y2="217" stroke="#994433" stroke-width="1.2"/>
+<circle cx="250" cy="326" r="3" fill="#7C6D5C"/>
+<circle cx="294" cy="326" r="3" fill="#7C6D5C"/>
+<circle cx="338" cy="326" r="3" fill="#7C6D5C"/>
+<circle cx="382" cy="326" r="3" fill="#7C6D5C"/>
+<circle cx="426" cy="326" r="3" fill="#7C6D5C"/>
+<circle cx="470" cy="326" r="3" fill="#7C6D5C"/>
+<circle cx="514" cy="326" r="3" fill="#7C6D5C"/>
+<text x="380" y="352" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">七种无常 · 皆是自心妄想，非常无常性</text>
+<text x="380" y="384" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">常堕作者有作过，无常堕所作断灭过；离一异俱不俱，故不可说</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">言说分别生则有过；分别觉灭，寂静慧永离常无常熏</text>
+</svg>

@@ -119,7 +119,57 @@ def fig_yishen():
     return f.save(str(OUT))
 
 
+def fig_zijue():
+    f = Fig("自觉圣智境界", "lc8-zijue")
+    # 中心自觉圣智圆，外五法自性点环绕内收
+    f.ring(380, 250, 46, OCH, 1.4)
+    f.t(380, 255, "自觉圣智", 12, OCH)
+    pts = [(380, 130), (494, 213), (450, 347), (310, 347), (266, 213)]
+    for x, y in pts:
+        f.dot(x, y, 4, BR)
+        f.arr(x, y, 380 + (x - 380) * 0.55, 250 + (y - 250) * 0.55, BR, 0.9)
+    f.t(380, 112, "五法自性 · 不实妄想（外绕）", 10, LG)
+    f.t(380, 384, "摄所摄计著、堕有无见皆向外驰；觉自心现量，妄想不生", 11, BR)
+    f.concl("身心转变，离五法自性事见，入如来自觉境界")
+    return f.save(str(OUT))
+
+
+def fig_niepan():
+    f = Fig("涅槃与不生不灭", "lc10-niepan")
+    # 左竖轴，四级递进横带自左向右收归涅槃
+    f.line(150, 140, 150, 330, BR, 1.0)
+    steps = [("无生", 150, 120), ("无灭", 200, 180), ("寂灭", 250, 240), ("自性涅槃", 300, 300)]
+    for lab, y, w in steps:
+        f.rect(150, y - 18, w, 36, BR, P, 1.0)
+        f.t(166, y + 4, lab, 12, INK, 'start')
+    f.t(380, 384, "无事无因、无攀缘，出过一切虚伪；离根量言说，非离法外别证一境", 11, BR)
+    f.concl("无生则无灭，寂灭即自性涅槃；真实义见，离妄想心心数法")
+    return f.save(str(OUT))
+
+
+def fig_changwu():
+    f = Fig("破外道常无常计", "lc11-changwu")
+    # 中央如来离二边；左右常、无常二边加叉
+    f.rect(280, 188, 200, 72, BR, P, 1.2)
+    f.t(380, 218, "如来", 11, LG)
+    f.t(380, 240, "非常非无常", 13, OCH)
+    f.rect(90, 198, 120, 52, BR, P, 1.0)
+    f.t(150, 228, "常", 13, INK)
+    f.xmark(238, 224, 7)
+    f.rect(550, 198, 120, 52, BR, P, 1.0)
+    f.t(610, 228, "无常", 13, INK)
+    f.xmark(522, 224, 7)
+    # 下七小点：七种无常皆自心妄想
+    for i in range(7):
+        f.dot(250 + i * 44, 326, 3, BR)
+    f.t(380, 352, "七种无常 · 皆是自心妄想，非常无常性", 10, LG)
+    f.t(380, 384, "常堕作者有作过，无常堕所作断灭过；离一异俱不俱，故不可说", 11, BR)
+    f.concl("言说分别生则有过；分别觉灭，寂静慧永离常无常熏")
+    return f.save(str(OUT))
+
+
 if __name__ == "__main__":
     for fn in (fig_haishang, fig_niju, fig_zongshuo,
-               fig_erwowo, fig_liju, fig_yishen):
+               fig_erwowo, fig_liju, fig_yishen,
+               fig_zijue, fig_niepan, fig_changwu):
         print(fn())
