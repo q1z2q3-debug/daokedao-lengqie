@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">百八问 · 百八句</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="150" width="150" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="185" y="178" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">立句</text>
+<rect x="500" y="150" width="150" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="575" y="178" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">遣句</text>
+<line x1="380" y1="140" x2="380" y2="320" stroke="#DCD5C8" stroke-width="1.2" stroke-dasharray="4,4"/>
+<circle cx="150" cy="216" r="3" fill="#7C6D5C"/>
+<circle cx="550" cy="216" r="3" fill="#7C6D5C"/>
+<line x1="154" y1="216" x2="546" y2="216" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="216" x2="388" y2="216" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="180" cy="216" r="3" fill="#7C6D5C"/>
+<circle cx="580" cy="216" r="3" fill="#7C6D5C"/>
+<line x1="184" y1="216" x2="576" y2="216" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="216" x2="388" y2="216" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="210" cy="216" r="3" fill="#7C6D5C"/>
+<circle cx="610" cy="216" r="3" fill="#7C6D5C"/>
+<line x1="214" y1="216" x2="606" y2="216" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="216" x2="388" y2="216" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="150" cy="234" r="3" fill="#7C6D5C"/>
+<circle cx="550" cy="234" r="3" fill="#7C6D5C"/>
+<line x1="154" y1="234" x2="546" y2="234" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="234" x2="388" y2="234" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="180" cy="234" r="3" fill="#7C6D5C"/>
+<circle cx="580" cy="234" r="3" fill="#7C6D5C"/>
+<line x1="184" y1="234" x2="576" y2="234" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="234" x2="388" y2="234" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="210" cy="234" r="3" fill="#7C6D5C"/>
+<circle cx="610" cy="234" r="3" fill="#7C6D5C"/>
+<line x1="214" y1="234" x2="606" y2="234" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="234" x2="388" y2="234" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="150" cy="252" r="3" fill="#7C6D5C"/>
+<circle cx="550" cy="252" r="3" fill="#7C6D5C"/>
+<line x1="154" y1="252" x2="546" y2="252" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="252" x2="388" y2="252" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="180" cy="252" r="3" fill="#7C6D5C"/>
+<circle cx="580" cy="252" r="3" fill="#7C6D5C"/>
+<line x1="184" y1="252" x2="576" y2="252" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="252" x2="388" y2="252" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="210" cy="252" r="3" fill="#7C6D5C"/>
+<circle cx="610" cy="252" r="3" fill="#7C6D5C"/>
+<line x1="214" y1="252" x2="606" y2="252" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="252" x2="388" y2="252" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="150" cy="270" r="3" fill="#7C6D5C"/>
+<circle cx="550" cy="270" r="3" fill="#7C6D5C"/>
+<line x1="154" y1="270" x2="546" y2="270" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="270" x2="388" y2="270" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="180" cy="270" r="3" fill="#7C6D5C"/>
+<circle cx="580" cy="270" r="3" fill="#7C6D5C"/>
+<line x1="184" y1="270" x2="576" y2="270" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="270" x2="388" y2="270" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="210" cy="270" r="3" fill="#7C6D5C"/>
+<circle cx="610" cy="270" r="3" fill="#7C6D5C"/>
+<line x1="214" y1="270" x2="606" y2="270" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="270" x2="388" y2="270" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="150" cy="288" r="3" fill="#7C6D5C"/>
+<circle cx="550" cy="288" r="3" fill="#7C6D5C"/>
+<line x1="154" y1="288" x2="546" y2="288" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="288" x2="388" y2="288" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="180" cy="288" r="3" fill="#7C6D5C"/>
+<circle cx="580" cy="288" r="3" fill="#7C6D5C"/>
+<line x1="184" y1="288" x2="576" y2="288" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="288" x2="388" y2="288" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="210" cy="288" r="3" fill="#7C6D5C"/>
+<circle cx="610" cy="288" r="3" fill="#7C6D5C"/>
+<line x1="214" y1="288" x2="606" y2="288" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="288" x2="388" y2="288" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="150" cy="306" r="3" fill="#7C6D5C"/>
+<circle cx="550" cy="306" r="3" fill="#7C6D5C"/>
+<line x1="154" y1="306" x2="546" y2="306" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="306" x2="388" y2="306" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="180" cy="306" r="3" fill="#7C6D5C"/>
+<circle cx="580" cy="306" r="3" fill="#7C6D5C"/>
+<line x1="184" y1="306" x2="576" y2="306" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="306" x2="388" y2="306" stroke="#F7F4EE" stroke-width="7"/>
+<circle cx="210" cy="306" r="3" fill="#7C6D5C"/>
+<circle cx="610" cy="306" r="3" fill="#7C6D5C"/>
+<line x1="214" y1="306" x2="606" y2="306" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="372" y1="306" x2="388" y2="306" stroke="#F7F4EE" stroke-width="7"/>
+<text x="380" y="344" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">百八组对句 · 先佛所传，应当修学</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">句句先立即遣，两边俱离；句非住句，法执无处落脚</text>
+</svg>

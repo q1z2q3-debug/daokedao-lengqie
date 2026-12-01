@@ -147,6 +147,72 @@ def fig_niepan():
     return f.save(str(OUT))
 
 
+def fig_fahui():
+    f = Fig("法会请起 · 大慧上首", "lc1-fahui")
+    # 上：佛座高台（不绘佛像）
+    f.rect(250, 116, 260, 40, BR, P, 1.2)
+    f.t(380, 141, "佛住楞伽山顶", 12, INK)
+    # 左：赞偈四短横，表离四见
+    verses = ["离生灭", "离心识", "离断常", "离我法"]
+    for i, v in enumerate(verses):
+        y = 176 + i * 32
+        f.rect(110, y - 12, 150, 24, BR, P, 1.0)
+        f.t(185, y + 4, v, 11, INK)
+    f.t(185, 316, "偈赞离执 · 智不得有无而兴大悲", 10, LG)
+    # 右：大慧上首突出牌（赭边）
+    f.rect(430, 196, 200, 70, OCH, P, 1.4)
+    f.t(530, 226, "大慧上首", 13, OCH)
+    f.t(530, 250, "合掌请问 · 百八义仰咨", 10, BR)
+    # 台下众列：堪闻之机
+    for i in range(7):
+        f.dot(250 + i * 43, 340, 4, BR)
+    f.t(380, 372, "大比丘僧 · 大菩萨众，于五法自性识、二无我究竟通达，堪闻此藏识之谈", 10, LG)
+    f.concl("大慧为上首请问，佛许为说自证自觉之境界")
+    return f.save(str(OUT))
+
+
+def fig_baiwen():
+    f = Fig("百八问 · 百八句", "lc2-baiwen")
+    # 左右双牌：立句 / 遣句
+    f.rect(110, 150, 150, 44, BR, P, 1.2)
+    f.t(185, 178, "立句", 13, INK)
+    f.rect(500, 150, 150, 44, BR, P, 1.2)
+    f.t(575, 178, "遣句", 13, INK)
+    # 中缝虚线（句非住句）
+    f.line(380, 140, 380, 320, LINE, 1.2, "4,4")
+    # 六行三列对句点阵：左立右遣，浅线相连中缝开断口
+    for r in range(6):
+        y = 216 + r * 18
+        for c in range(3):
+            lx = 150 + c * 30
+            rx = 550 + c * 30
+            f.dot(lx, y, 3, BR)
+            f.dot(rx, y, 3, BR)
+            f.line(lx + 4, y, rx - 4, y, LINE, 0.8)
+            f.gap(372, y, 388, y, half=7)
+    f.t(380, 344, "百八组对句 · 先佛所传，应当修学", 10, LG)
+    f.concl("句句先立即遣，两边俱离；句非住句，法执无处落脚")
+    return f.save(str(OUT))
+
+
+def fig_liutong():
+    f = Fig("结经流通 · 偈颂付嘱", "lc12-liutong")
+    # 上：偈颂牌，四经同制断肉
+    f.rect(170, 116, 420, 64, BR, P, 1.2)
+    f.t(380, 142, "缚象经 · 大云经 · 央掘利魔罗经 · 楞伽经", 12, INK)
+    f.t(380, 164, "同制断肉 · 无量因缘不应食肉", 10, BR)
+    # 慈心横带
+    f.rect(170, 206, 420, 32, BR, P, 1.0)
+    f.t(380, 227, "长养慈心 · 不令众生惊怖，障圣道故遮五种十种", 11, INK)
+    # 下：受持行列，付嘱传持
+    for i in range(6):
+        f.rect(150 + i * 72, 286, 60, 40, BR, P, 1.0)
+        f.t(180 + i * 72, 310, ["受", "持", "读", "诵", "成", "熟"][i], 11, INK)
+    f.t(380, 352, "佛以法付菩萨，令后世受持、成熟众生", 10, LG)
+    f.concl("以慈戒结一经，解行相应；付嘱传持，流布后世")
+    return f.save(str(OUT))
+
+
 def fig_changwu():
     f = Fig("破外道常无常计", "lc11-changwu")
     # 中央如来离二边；左右常、无常二边加叉
@@ -169,7 +235,9 @@ def fig_changwu():
 
 
 if __name__ == "__main__":
-    for fn in (fig_haishang, fig_niju, fig_zongshuo,
+    for fn in (fig_fahui, fig_baiwen,
+               fig_haishang, fig_niju, fig_zongshuo,
                fig_erwowo, fig_liju, fig_yishen,
-               fig_zijue, fig_niepan, fig_changwu):
+               fig_zijue, fig_niepan, fig_changwu,
+               fig_liutong):
         print(fn())

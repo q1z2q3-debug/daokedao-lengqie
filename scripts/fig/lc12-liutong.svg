@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">结经流通 · 偈颂付嘱</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="170" y="116" width="420" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="380" y="142" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">缚象经 · 大云经 · 央掘利魔罗经 · 楞伽经</text>
+<text x="380" y="164" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同制断肉 · 无量因缘不应食肉</text>
+<rect x="170" y="206" width="420" height="32" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="227" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">长养慈心 · 不令众生惊怖，障圣道故遮五种十种</text>
+<rect x="150" y="286" width="60" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="180" y="310" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">受</text>
+<rect x="222" y="286" width="60" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="252" y="310" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">持</text>
+<rect x="294" y="286" width="60" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="324" y="310" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">读</text>
+<rect x="366" y="286" width="60" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="396" y="310" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诵</text>
+<rect x="438" y="286" width="60" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="468" y="310" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">成</text>
+<rect x="510" y="286" width="60" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="540" y="310" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">熟</text>
+<text x="380" y="352" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">佛以法付菩萨，令后世受持、成熟众生</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">以慈戒结一经，解行相应；付嘱传持，流布后世</text>
+</svg>
