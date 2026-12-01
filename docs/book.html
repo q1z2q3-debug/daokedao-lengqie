@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23994433'/%3E%3Ctext x='32' y='46' font-size='30' text-anchor='middle' fill='%23F7F4EE' font-family='serif'%3E%E4%BC%BD%3C/text%3E%3C/svg%3E">
+<title>润泽说 道可道之楞伽经 · 阅读版</title>
+<style>
+:root{--paper:#F7F4EE;--paper2:#FCFAF6;--ink:#25211D;--ink2:#3B352F;--ochre:#994433;--brown:#7C6D5C;--line:#DCD5C8;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;
+  -webkit-font-smoothing:antialiased;line-height:1.95;}
+.page{max-width:780px;margin:0 auto;padding:56px 28px 80px;}
+
+.toc{background:var(--paper2);border:1px solid var(--line);padding:22px 24px;margin-bottom:52px;}
+.toc h4{margin:0 0 14px;font-size:13px;letter-spacing:.22em;color:var(--brown);font-weight:400;}
+.toc ol{list-style:none;margin:0;padding:0;}
+.toc li a{display:flex;gap:9px;align-items:baseline;text-decoration:none;color:var(--ink);
+  font-size:14px;padding:5px 0;border-bottom:1px dotted #E4DDD0;}
+.toc li a:hover{color:var(--ochre);}
+.toc li.wide a{border-bottom:1px solid #E4DDD0;margin-top:6px;color:var(--brown);letter-spacing:.06em;}
+.toc i{font-style:normal;font-size:11.5px;color:var(--ochre);min-width:20px;text-align:right;}
+
+.toc .search{position:relative;margin:0 0 12px;}
+.toc .search input{width:100%;padding:9px 12px;font-size:14.5px;color:var(--ink);
+  background:var(--paper);border:1px solid var(--line);border-radius:6px;font-family:inherit;}
+.toc .search input:focus{outline:none;border-color:var(--ochre);}
+.sr{position:absolute;left:0;right:0;top:100%;margin-top:6px;background:var(--paper2);border:1px solid var(--line);
+  border-radius:6px;box-shadow:0 6px 18px rgba(60,45,30,.14);max-height:320px;overflow:auto;z-index:30;}
+.sr a{display:block;padding:8px 12px;text-decoration:none;color:var(--ink2);font-size:14px;border-bottom:1px dotted #EAE3D6;}
+.sr a:hover{background:#F1EAE0;color:var(--ochre);}
+.sr a .ss{display:block;font-size:12px;color:var(--brown);}
+.sr .none{padding:10px 12px;font-size:13px;color:var(--brown);}
+
+details.vol{border-top:1px solid #EAE3D6;}
+details.vol:first-of-type{border-top:none;}
+details.vol summary{cursor:pointer;list-style:none;display:flex;justify-content:flex-start;align-items:baseline;
+  gap:8px;padding:11px 2px;font-size:15px;font-weight:600;letter-spacing:.12em;color:var(--ink);}
+details.vol summary::before{content:"▾";color:var(--ochre);font-size:12px;}
+details.vol:not([open]) summary::before{content:"▸";}
+details.vol summary em{font-style:normal;font-size:12px;color:var(--brown);letter-spacing:.05em;margin-left:auto;}
+details.vol ol{padding:2px 0 8px 26px;}
+.toc li a{display:flex;gap:9px;align-items:baseline;text-align:left;}
+.toc li a span{flex:1;}
+.ltag{display:inline-block;margin:2px 0 0;font-size:12px;font-weight:400;letter-spacing:.14em;color:var(--ochre);background:#F1EAE0;border:1px solid var(--line);border-radius:2px;padding:2px 10px;}
+.lead{margin:2px 0 24px;padding:12px 16px;background:#FBF3EE;border-left:2px solid var(--ochre);font-size:15.5px;color:var(--brown);line-height:1.85;}
+.ldesc{margin:6px 2px 10px;font-size:12.5px;color:var(--brown);line-height:1.7;}
+.line-nav{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;}
+.line-head{font-size:12px;letter-spacing:.22em;color:var(--brown);margin:0 0 10px;}
+ol.wide-list{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #EAE3D6;}
+ol.wide-list li.wide a{margin-top:0;}
+
+#progress{position:fixed;top:0;left:0;height:2.5px;background:var(--ochre);width:0;z-index:50;}
+
+h2{font-size:24px;font-weight:700;letter-spacing:.06em;margin:56px 0 24px;
+  padding-top:20px;border-top:1px solid var(--line);}
+h2::before{content:"";display:block;width:30px;height:2px;background:var(--ochre);margin:0 0 16px;}
+h2.part{display:flex;flex-direction:column;gap:6px;padding-top:26px;margin-top:72px;}
+h2.part::before{margin-bottom:14px;}
+h2.part .pn{font-size:13px;font-weight:400;letter-spacing:.3em;color:var(--brown);}
+h2.part .pt{font-size:27px;letter-spacing:.1em;}
+h3{font-size:15px;font-weight:600;letter-spacing:.14em;color:var(--ochre);
+  margin:30px 0 10px;display:flex;align-items:center;gap:10px;}
+h3::after{content:"";flex:1;height:1px;background:#EAE3D6;}
+
+p{margin:0 0 1.02em;font-size:17px;color:var(--ink2);text-align:justify;}
+ul{margin:0 0 16px;padding-left:0;list-style:none;}
+li{font-size:16.5px;color:var(--ink2);margin-bottom:8px;padding-left:16px;position:relative;text-align:justify;}
+li::before{content:"";position:absolute;left:0;top:.85em;width:5px;height:5px;background:#C9B7A4;border-radius:50%;}
+ol{margin:0 0 16px;padding-left:1.8em;}
+ol li{padding-left:0;}
+ol li::before{content:none;}
+
+blockquote.sutra{margin:24px 0 28px;padding:18px 22px;background:#FBF3EE;
+  border-left:3px solid var(--ochre);}
+blockquote.sutra p{margin:0 0 .62em;font-size:16px;line-height:2.05;color:#4A4139;letter-spacing:.03em;}
+blockquote.sutra p:last-child{margin-bottom:0;}
+blockquote.sutra p strong{color:var(--ochre);font-weight:600;}
+
+table.t{width:100%;border-collapse:collapse;margin:14px 0 26px;font-size:14px;}
+table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;
+  vertical-align:top;line-height:1.72;word-break:break-word;}
+table.t th{background:#F1EAE0;font-weight:600;color:var(--ink);}
+table.t td{color:var(--ink2);}
+
+.fig-todo{margin:10px 0;font-size:13.5px;color:var(--brown);letter-spacing:.08em;
+  padding:18px;border:1px dashed var(--line);text-align:center;}
+.foot{margin-top:68px;padding-top:24px;border-top:1px solid var(--line);text-align:center;
+  font-size:13px;color:var(--brown);letter-spacing:.1em;line-height:2.1;}
+
+@media (max-width:640px){
+  .page{padding:30px 17px 54px;}
+  h2.part .pt{font-size:22px;}
+  h2{font-size:21px;margin-top:42px;}
+  p{font-size:16px;}
+  li{font-size:15.3px;}
+  table.t{font-size:12.5px;display:block;overflow-x:auto;white-space:nowrap;}
+}
+
+.cover{position:relative;margin-bottom:44px;padding:78px 46px 56px;min-height:560px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+  border:1px solid var(--line);background:radial-gradient(130% 90% at 50% 0%,#FCFAF6 0%,#F7F4EE 62%,#F1EADB 100%);}
+.cover::before{content:"";position:absolute;inset:13px;border:1px solid #E0D6C4;pointer-events:none;}
+.cover::after{content:"";position:absolute;inset:18px;border:1px solid #EFE7D8;pointer-events:none;}
+.cover .series{font-size:11.5px;letter-spacing:.52em;color:var(--brown);text-align:center;}
+.cover .stage{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;margin-top:30px;}
+.cover .gatha{writing-mode:vertical-rl;font-size:14px;line-height:2.5;letter-spacing:.2em;color:#6E6153;}
+.cover .gatha.l{justify-self:start;text-align:left;}
+.cover .gatha.r{justify-self:end;text-align:left;}
+.cover .center{text-align:center;}
+.cover h1{writing-mode:vertical-rl;font-size:54px;font-weight:700;letter-spacing:.2em;line-height:1.35;
+  margin:0 auto;color:var(--ink);}
+.cover .sub{margin-top:18px;font-size:13px;color:var(--brown);letter-spacing:.14em;}
+.cover .tag{display:inline-block;margin-top:12px;padding:2px 10px;font-size:11.5px;letter-spacing:.4em;
+  color:var(--ochre);border:1px solid #D8B9AE;}
+.cover .seal{width:46px;height:46px;margin:22px auto 0;background:var(--ochre);color:#FCFAF6;
+  display:grid;place-items:center;font-size:17px;letter-spacing:0;box-shadow:0 0 0 3px #F7F4EE,0 0 0 4px #E2D5C0;}
+.cover .meta{margin-top:30px;padding-top:16px;border-top:1px solid #E6DECF;
+  font-size:11.5px;color:#9C8E7C;letter-spacing:.16em;text-align:center;}
+.cover .meta span:not(:last-child)::after{content:"　·　";color:#C4B9A8;}
+
+.frontis{position:relative;margin:0 0 46px;padding:72px 40px 56px;border:1px solid var(--line);
+  background:var(--paper2);text-align:center;}
+.frontis .fseries{font-size:11.5px;letter-spacing:.5em;color:var(--brown);}
+.frontis .ftitle{font-size:34px;font-weight:700;letter-spacing:.28em;margin:26px 0 10px;color:var(--ink);}
+.frontis .fsub{font-size:13.5px;color:var(--brown);letter-spacing:.16em;}
+.frontis .frule{width:46px;height:1px;background:#C8B79F;margin:30px auto 26px;}
+.frontis .fname{font-size:15px;letter-spacing:.4em;color:var(--ink);}
+.frontis .fmeta{margin-top:26px;font-size:12px;line-height:2.35;color:#8E8071;letter-spacing:.1em;}
+.frontis .fseal{width:34px;height:34px;margin:30px auto 0;background:none;border:1px solid var(--ochre);
+  color:var(--ochre);display:grid;place-items:center;font-size:13px;letter-spacing:.02em;}
+
+figure.fig{margin:34px 0 38px;padding:0;}
+figure.fig img,figure.fig svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper2);}
+figure.fig figcaption{margin-top:11px;font-size:12.5px;line-height:1.9;color:var(--brown);text-align:center;letter-spacing:.06em;}
+figure.fig figcaption span{color:#9C8E7C;}
+
+figure.fig .fig-bg{width:100%;background-size:100% 100%;background-repeat:no-repeat;
+  background-position:center;border:1px solid var(--line);background-color:var(--paper2);
+  box-shadow:0 1px 4px rgba(60,45,30,.08);}
+figure.fig svg{display:none;}
+</style>
+</head>
+<body>
+<div class="page">
+    <section class="cover">
+    <div class="series">润 泽 说 · 道 可 道</div>
+    <div class="stage">
+      <div class="gatha l">如来藏识<br>转识成智</div>
+      <div class="center">
+        <h1>楞伽</h1>
+        <div class="sub">《楞伽阿跋多罗宝经》通释</div>
+        <div class="tag">四 卷 一 品</div>
+        <div class="seal">伽</div>
+      </div>
+      <div class="gatha r">三界唯心<br>万法唯识</div>
+    </div>
+    <div class="meta"><span>刘宋求那跋陀罗译 · T16n0670</span><span>五法三自性 · 八识二无我</span><span>宗通说通 · 转识成智</span><span>二〇二六年十二月</span></div>
+  </section>
+
+  <div class="frontis">
+  <div class="fseries">润 泽 说 · 道 可 道</div>
+  <div class="ftitle">楞伽</div>
+  <div class="fsub">《楞伽阿跋多罗宝经》通释</div>
+  <div class="frule"></div>
+  <div class="fname">润泽　著</div>
+  <div class="fmeta">底本　刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘<br>体例　四卷 · 义理分节 · 每节六段 · 历代诸说小栏<br>参证　虚妄唯识 · 真常唯心 · 宗下印心<br>版本　v0.1.0 · 二〇二六年十二月</div>
+  <div class="fseal">伽</div>
+</div>
+
+  <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div>
+<ol class="wide-list"><li class="wide"><a href="#第一节-法会请起预案-体例示范"><i>·</i><span>第一节 法会请起（预案 · 体例示范）</span></a></li>
+<li class="wide"><a href="#第一节-法会请起预案-体例示范"><i>·</i><span>第1节　法会请起（预案 · 体例示范）</span></a></li></ol></nav>
+  <main><h1 id="润泽说-道可道之楞伽经">润泽说 道可道之楞伽经</h1>
+<h2 id="楞伽阿跋多罗宝经通释">《楞伽阿跋多罗宝经》通释</h2>
+<hr />
+<h3 id="前言-达摩印心之一卷唯识如来藏之合流">前言　达摩印心之一卷，唯识如来藏之合流</h3>
+<h3 id="一源流四卷楞伽宗门初祖所传">一、源流：四卷楞伽，宗门初祖所传</h3>
+<p>据《续高僧传》《楞伽师资记》所记，菩提达摩东来，以四卷《楞伽经》授慧可，谓”我观汉地，唯有此经，仁者依行，自得度世”。故楞伽一典，在宗门初起时是印心的所依；至五祖、六祖以后，宗门所依渐转《金刚经》，中唐以降复重《楞严》。此是所依经典的递变，不可把后起的取径倒回早期。</p>
+<p>须辨明：<strong>达摩所传是楞伽的义理印证，不是把楞伽立为宗门唯一所宗之经。</strong>
+与系列既成诸典一样，本书只借本经辨义，不做宗派攀附。</p>
+<h3 id="二定位虚妄唯识与真常唯心的合流">二、定位：虚妄唯识与真常唯心的合流</h3>
+<p>汉传大乘经论，一路由般若破相，一路开显真心。本经站在两者交汇处：</p>
+<ul>
+<li>说
+<strong>五法、三自性、八识、二无我</strong>，与虚妄唯识一系相贯，辨妄识的来历与结构；</li>
+<li>说
+<strong>如来藏藏识</strong>，明妄识不离真心，真常与妄识不一不异，与真常唯心一系相贯。</li>
+</ul>
+<p>一句话定位：<strong>《心经》《金刚》破到空，《楞严》于空指出常住真心；《楞伽》再把”妄识与真心是什么关系、如何转识成智”这一层，用唯识名相逐层辨清。</strong>
+空是所破，藏性是所显，转识成智是所归。</p>
+<h3 id="三三译对勘底本与异译">三、三译对勘：底本与异译</h3>
+<p>本经现存三译，均在大正藏第十六册：</p>
+<table class="t">
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>译本</th>
+<th>经号</th>
+<th>译者</th>
+<th>卷数</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>楞伽阿跋多罗宝经</td>
+<td>T16n0670</td>
+<td>刘宋求那跋陀罗</td>
+<td>四卷</td>
+<td>本书底本；达摩印心所依本，总一品「一切佛语心品」分四卷</td>
+</tr>
+<tr class="even">
+<td>入楞伽经</td>
+<td>T16n0671</td>
+<td>元魏菩提流支</td>
+<td>十卷</td>
+<td>异译对勘；分品较细</td>
+</tr>
+<tr class="odd">
+<td>大乘入楞伽经</td>
+<td>T16n0672</td>
+<td>唐实叉难陀</td>
+<td>七卷</td>
+<td>异译对勘；文辞较畅</td>
+</tr>
+<tr class="even">
+<td>楞伽会译</td>
+<td>X01n0008</td>
+<td>明员珂</td>
+<td>—</td>
+<td>合三本会校，供参证</td>
+</tr>
+</tbody>
+</table>
+<p>异文处两存；取舍理由在该节「历代诸说」栏末注明。底本引文存原字，释文用今字（体例见下）。</p>
+<h3 id="四本书读法循名相辨真心落回自心">四、本书读法：循名相辨真心，落回自心</h3>
+<p>本经名相繁密：五法、三自性、八识、二无我、宗通说通、如来藏藏识。本书读法仍循系列三层：</p>
+<ul>
+<li><strong>第一层 ·
+字上探究</strong>：核心名相先查梵文原词、汉译流变、古义勘正，不以后世义训倒灌。</li>
+<li><strong>第二层 ·
+由名入义、由义入心</strong>：名相落到当下这一念，勘验妄识如何起、真心如何在。</li>
+<li><strong>第三层 ·
+连名相也不必抓</strong>：得意忘言，此层不入纸面，只在修证处验。</li>
+</ul>
+<hr />
+<h3 id="体例与总纲">体例与总纲</h3>
+<h3 id="一全书体例每节六段另立诸说一栏">一、全书体例（每节六段，另立诸说一栏）</h3>
+<p>每一节统一按六段展开：</p>
+<ol type="1">
+<li><strong>原文底本</strong>（四卷本通行字句，异译异读另注）</li>
+<li><strong>节题释义</strong>（科判标题的字面与义理；标题非经，须标明）</li>
+<li><strong>字源与名相</strong>（梵文原词、汉译流变、古义勘正）</li>
+<li><strong>逐段深解</strong>（本节核心义理，逐句落地）</li>
+<li><strong>俗见勘破</strong>（列常见误读，逐条正解）</li>
+<li><strong>跨典互参</strong>（系列已作经典与外典对照，只作旁参；佛典内部互参优先，外典至多一条）</li>
+</ol>
+<p>每节末另挂一栏
+<strong>「历代诸说」</strong>：注家｜要点｜出处。历代注疏、近代考辨一路并陈，分歧两存，不替古人下断语。</p>
+<p><strong>出处与回查口径</strong>：注家条目补到卷次／科判／章节；现代著作补版本与页码。未核到原书者先标”待核”，不臆造卷次页码。两说并存时，栏末注明本书从某说及其理由。</p>
+<p><strong>文字与异体字口径</strong>：经文引文（blockquote
+底本）存原字；释文、名相、表格、图注用今字。异体字全局校订时跳过引文行，不改动底本用字。</p>
+<h3 id="二关于真伪与考辨另置附录不入正文">二、关于真伪与考辨（另置附录，不入正文）</h3>
+<p>本经译本源流、名相来源、与唯识论典的关系等考辨，另设附录与正文分置；疑义诸说在附录并陈存疑，正文不引为破义之据。此与系列”被否定稿另库存疑、不毁不混”的规矩一致。</p>
+<h3 id="三科判预案节次待作者拍板本表为脉络草案">三、科判预案（节次待作者拍板，本表为脉络草案）</h3>
+<p>四卷本总一品贯串，系列六段体例须按义理段落切分，不直接按品目。下列八段为脉络预案，最终节数、卷组归属以母本定稿为准：</p>
+<table class="t">
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>段序</th>
+<th>纲目（预案）</th>
+<th>核心义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>一</td>
+<td>法会请起 · 罗婆那王劝请 · 入楞伽城</td>
+<td>藏识海与圣足山之喻，法会因缘</td>
+</tr>
+<tr class="even">
+<td>二</td>
+<td>五法：名、相、分别、正智、如如</td>
+<td>妄法与真法的五类分齐</td>
+</tr>
+<tr class="odd">
+<td>三</td>
+<td>三自性：遍计所执、依他起、圆成实</td>
+<td>妄执、缘起、真如三层</td>
+</tr>
+<tr class="even">
+<td>四</td>
+<td>八识与藏识：阿赖耶识与转识</td>
+<td>识的结构；如来藏藏识不一不异</td>
+</tr>
+<tr class="odd">
+<td>五</td>
+<td>二无我：人无我、法无我</td>
+<td>我执与法执的双层勘破</td>
+</tr>
+<tr class="even">
+<td>六</td>
+<td>宗通与说通</td>
+<td>自证宗通，言教说通</td>
+</tr>
+<tr class="odd">
+<td>七</td>
+<td>缘起与二边：因作缘作、有无生灭</td>
+<td>离一异、离断常，破外道妄计</td>
+</tr>
+<tr class="even">
+<td>八</td>
+<td>顿渐与成佛次第 · 佛境界涅槃</td>
+<td>断惑转识成智，归无所得</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="sutra">
+<p>说明：以上为骨架预案，非定稿节次。母本定稿后，卷次映射、主线索引、义理图注再逐项补入
+<code>scripts/build_html.py</code>。</p>
+</blockquote>
+<hr />
+<h2 id="第一节-法会请起预案-体例示范">第一节　法会请起（预案 ·
+体例示范）</h2>
+<blockquote class="sutra">
+<p>本节为体例占位，示范六段与诸说栏的格式；逐段深解正文待母本定稿后展开，不在骨架期杜撰。</p>
+</blockquote>
+<h3 id="原文底本">原文底本</h3>
+<p>〔四卷本对应经文待录；异译 T16n0671、T16n0672 异文另注。〕</p>
+<h3 id="节题释义">节题释义</h3>
+<p>〔“标题非经”：本节科判题系本书所立，非本经原文篇目。〕</p>
+<h3 id="字源与名相">字源与名相</h3>
+<ul>
+<li><strong>罗婆那（Rāvaṇa）</strong>：〔梵文原词与汉译流变待核。〕</li>
+<li><strong>楞伽（Laṅkā）</strong>：〔山名／城名，义理待核。〕</li>
+</ul>
+<h3 id="逐段深解">逐段深解</h3>
+<p>〔待母本定稿后展开。〕</p>
+<h3 id="俗见勘破">俗见勘破</h3>
+<p>〔待母本定稿后展开。〕</p>
+<h3 id="跨典互参">跨典互参</h3>
+<p>〔佛典内部互参优先；外典至多一条。待定稿。〕</p>
+<p><strong>历代诸说</strong></p>
+<table class="t">
+<thead>
+<tr class="header">
+<th>注家</th>
+<th>要点</th>
+<th>出处</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>〔待补〕</td>
+<td>〔待补〕</td>
+<td>〔待核卷次／章节〕</td>
+</tr>
+</tbody>
+</table>
+</main>
+  <div class="foot">润泽说 道可道之楞伽经 · 通释<br>三界唯心，藏识如来藏；转识成智，归无所得</div>
+</div>
+<div id="progress"></div>
+<script>
+(function(){
+var INDEX = [{"t": "罗婆那（Rāvaṇa）", "s": "法会请起（预案 · 体例示范）", "href": "#第一节-法会请起预案-体例示范"}, {"t": "楞伽（Laṅkā）", "s": "法会请起（预案 · 体例示范）", "href": "#第一节-法会请起预案-体例示范"}];
+var q = document.getElementById('q'), sr = document.getElementById('sr');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function render(list){
+  if(!list.length){sr.innerHTML='<div class="none">无相近条目</div>';sr.hidden=false;return;}
+  sr.innerHTML=list.slice(0,40).map(function(x){return '<a href="'+x.href+'">'+esc(x.t)+'<span class="ss">'+esc(x.s)+'</span></a>';}).join('');
+  sr.hidden=false;
+}
+q.addEventListener('input',function(){
+  var v=q.value.trim().toLowerCase();
+  if(!v){sr.hidden=true;sr.innerHTML='';return;}
+  render(INDEX.filter(function(x){return x.t.toLowerCase().indexOf(v)>=0 || x.s.toLowerCase().indexOf(v)>=0;}));
+});
+document.addEventListener('click',function(e){if(!sr.contains(e.target)&&e.target!==q) sr.hidden=true;});
+var bar=document.getElementById('progress');
+function upd(){var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);bar.style.width=(p*100)+'%';}
+window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+</script>
+</body>
+</html>
