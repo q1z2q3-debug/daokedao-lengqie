@@ -221,7 +221,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘"),
            ("体例", "四卷 · 义理分节 · 每节六段 · 历代诸说小栏"),
            ("参证", "虚妄唯识 · 真常唯心 · 宗下印心"),
-           ("版本", "v0.5.0 · 二〇二六年十二月")],
+           ("版本", "v0.5.1 · 二〇二六年十二月")],
     seal="伽",
 )
 
@@ -321,6 +321,7 @@ table.t td{color:var(--ink2);}
   h2{font-size:21px;margin-top:42px;}
   p{font-size:16px;}
   li{font-size:15.3px;}
+  input{font-size:16px;}
   table.t{font-size:12.5px;display:block;overflow-x:auto;white-space:nowrap;}
 }
 """
