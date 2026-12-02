@@ -32,10 +32,28 @@ def vol_of(n):
         if a <= n <= b: return name
     return ''
 
-# ---------- 主线索引（定稿后填）：节号 -> (主线, 定位导语) ----------
-LINE_MAP = {}
-LINE_ORDER = []
-LINE_DESC = {}
+# ---------- 主线索引：节号 -> (主线, 定位导语) ----------
+LINE_ORDER = ["问端", "识藏", "宗通", "归趣"]
+LINE_DESC = {
+    "问端": "序分请问：法众集、大慧上首，百八问起全经辨执之端。",
+    "识藏": "辨妄识与真心：藏识转识不一不异，如来藏非外道我，二无我、离一异双破边见。",
+    "宗通": "由教归证：宗通内证、说通度他，自觉圣智现前，顿渐随机、意生身分齐。",
+    "归趣": "涅槃离过：不生不灭归自性涅槃，破常无常外道计，慈戒结经、付嘱流通。",
+}
+LINE_MAP = {
+    1: ("问端", "法会请起：摄法众集、大慧赞佛请问，全经问答由起。"),
+    2: ("问端", "百八问·百八句：双立双遣，破执而不立一法。"),
+    3: ("识藏", "识藏与转识：藏识为因、转识为缘，不一不异；摄七种性自性。"),
+    4: ("识藏", "如来藏辨：如来藏与外道神我之分，藏是无我离妄想的方便假名。"),
+    5: ("识藏", "二无我：人无我、法无我双破，佛知觉在断障离死。"),
+    6: ("识藏", "离一异二边：离一异、俱不俱、有无、常无常诸边见，觉自心现量。"),
+    7: ("宗通", "宗通与说通：宗为内证宗趣，说为教法言说，二者通达不相离。"),
+    8: ("宗通", "自觉圣智境界：离五法自性事见妄想，身心转变，入如来自觉。"),
+    9: ("宗通", "顿渐与意生身：四方便修行分齐，顿渐不执，如幻三昧一时俱生。"),
+    10: ("归趣", "涅槃与不生不灭：不生不灭非断常二边，即自性涅槃，不离自觉圣智。"),
+    11: ("归趣", "破外道常无常计：破常、无常二边及七种无常妄计，如来离二边。"),
+    12: ("归趣", "结经流通：遮肉慈戒作结，解行相应，付嘱传持流布后世。"),
+}
 
 # ---------- 图注字典：key -> (题注, 看图要点) ----------
 FIG_CAP = {
@@ -189,7 +207,7 @@ for k in LINE_ORDER:
     items = line_groups[k]
     if not items: continue
     lis = "\n".join('<li><a href="#%s"><i>%d</i><span>%s</span></a></li>' % (h, n, t) for h, n, t in items)
-    _line_html.append('<details class="vol linevol"><summary>%s<em>%d 节</em></summary>'
+    _line_html.append('<details class="vol linevol" open><summary>%s<em>%d 节</em></summary>'
                       '<p class="ldesc">%s</p><ol>%s</ol></details>' % (k, len(items), LINE_DESC[k], lis))
 line_nav = ('<div class="line-nav"><p class="line-head">循主线读</p>' + "\n".join(_line_html) + "</div>") if _line_html else ""
 
@@ -246,7 +264,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "刘宋求那跋陀罗译四卷本（CBETA T16n0670）；魏译 T16n0671、唐译 T16n0672 对勘"),
            ("体例", "四卷 · 义理分节 · 每节六段 · 历代诸说小栏"),
            ("参证", "虚妄唯识 · 真常唯心 · 宗下印心"),
-           ("版本", "v0.8.2 · 二〇二六年十二月")],
+           ("版本", "v0.8.3 · 二〇二六年十二月")],
     seal="伽",
 )
 
@@ -347,7 +365,10 @@ table.t td{color:var(--ink2);}
   p{font-size:16px;}
   li{font-size:15.3px;}
   input{font-size:16px;}
-  table.t{font-size:12.5px;display:block;overflow-x:auto;white-space:nowrap;}
+  .toc li a{min-height:44px;align-items:center;padding:10px 0;}
+  .line-head{font-size:13px;}
+  .ldesc{font-size:13.5px;line-height:1.8;}
+  table.t{font-size:13px;display:block;overflow-x:auto;white-space:nowrap;}
 }
 """
 CSS = CSS + kit.COVER_CSS + kit.FIG_CSS + """
@@ -355,6 +376,8 @@ figure.fig .fig-bg{width:100%;background-size:100% 100%;background-repeat:no-rep
   background-position:center;border:1px solid var(--line);background-color:var(--paper2);
   box-shadow:0 1px 4px rgba(60,45,30,.08);}
 figure.fig svg{display:none;}
+.cover .meta{line-height:2;}
+.cover .meta span{display:inline-block;margin:2px 0;}
 """
 
 HTML = """<!DOCTYPE html>
