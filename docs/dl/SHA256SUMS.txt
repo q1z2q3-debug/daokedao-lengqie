@@ -1,1 +1,2 @@
 2c251f3dfbbdac01d13b6ee5ccec3b0184bf368a60b1ce200fb30cf36eba8509  daokedao-lengqie-v0.8.0.apk
+2e5568be4e4db3ae47707117730a1af77cc6176bf0e160d17302da1aabc7a6d7  daokedao-lengqie-v0.8.1.apk
